@@ -1,0 +1,29 @@
+name = "almost"
+main = "worker.js"
+no_bundle = true
+compatibility_date = "2025-01-01"
+compatibility_flags = [ "nodejs_compat" ]
+
+[[rules]]
+type = "ESModule"
+globs = ["deepspace-agent.js", "schemas.js", "planner-model.js", "integrations.js"]
+fallthrough = true
+
+[assets]
+directory = "public"
+binding = "ASSETS"
+run_worker_first = true
+not_found_handling = "single-page-application"
+
+[vars]
+DEEPSPACE_APP_ID = "app_01M8F6G35ETGSHX7DDZAVT5BXX"
+APP_NAME = "Almost"
+
+[[durable_objects.bindings]]
+name = "BOARD"
+class_name = "Board"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = [ "Board" ]
+

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f7f5ec">
+  <meta name="description" content="Plan a group activity together. Share your limits privately, explore flexible options, and agree on a plan that works for everyone.">
+  <title>Almost — Group activity planner</title>
+  <link rel="icon" type="image/svg+xml" href="/mark.svg">
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header"><div class="shell header-inner">
+    <a class="brand" href="/" aria-label="Almost home"><img src="/mark.svg" width="38" height="38" alt=""><span>Almost</span></a>
+    <nav aria-label="Main navigation"><a class="nav-how" href="/#how-it-works">How it works</a><button class="btn btn-small nav-start" type="button" data-action="create">Create activity <i data-icon="arrow-right"></i></button></nav>
+  </div></header>
+  <main id="main" tabindex="-1">
+    <div id="home">
+      <section class="shell hero" aria-labelledby="hero-heading">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="field-line" aria-hidden="true"></span>Group activity planner</div>
+          <h1 id="hero-heading">Make room for <em>everyone.</em></h1>
+          <p class="intro">Plan something together. Share your limits privately and find the little adjustments that make a plan work for everyone.</p>
+          <div class="hero-actions"><button type="button" class="btn btn-primary" data-action="create">Create activity <i data-icon="arrow-right"></i></button><button class="join-link" type="button" data-action="join">Join an activity <i data-icon="corner"></i></button></div>
+          <form id="idea-form" class="idea-form">
+            <label for="idea">Or describe your activity</label>
+            <textarea id="idea" maxlength="700" rows="2" required placeholder="Saturday picnic in Shanghai, around ¥50 each…"></textarea>
+            <button class="text-btn" type="submit">Draft with AI <i data-icon="arrow-right"></i></button>
+            <span class="field-hint">Review the details before creating.</span>
+            <p class="feedback" role="alert" hidden></p>
+          </form>
+        </div>
+        <div class="hero-art" aria-hidden="true"><div class="photo-back"></div><div class="postcard"><img class="landscape" src="/field-guide.webp" alt="" fetchpriority="high"><div class="postcard-footer"><span class="postcard-caption">Common ground</span><span class="postcard-rule"></span><i data-icon="mountain"></i></div></div><span class="paper-tape"></span></div>
+      </section>
+      <section class="guide-band" id="how-it-works" aria-labelledby="guide-heading"><div class="shell guide">
+        <div class="guide-heading"><h2 id="guide-heading">How it works</h2><span class="guide-divider"></span><i data-icon="compass"></i></div>
+        <div class="guide-grid">
+          <article><span class="guide-icon apricot"><i data-icon="flag"></i></span><div><h3>Put an idea forward</h3><p>Create an activity and invite your friends. Add alternatives if the first idea doesn’t fit.</p></div></article>
+          <article><span class="guide-icon sage"><i data-icon="sliders"></i></span><div><h3>Set your limits privately</h3><p>Mark what works, where you can flex, and what’s a firm limit. Your answers stay yours.</p></div></article>
+          <article><span class="guide-icon butter"><i data-icon="handshake"></i></span><div><h3>Agree on a plan</h3><p>Consider a small adjustment if you want to. The plan is agreed when everyone says yes.</p></div></article>
+        </div>
+      </div></section>
+      <section class="shell recent-section" id="recent" hidden><h2>Your activities on this device</h2><div id="recent-list"></div></section>
+    </div>
+    <section id="room" class="shell room" hidden aria-live="off"></section>
+  </main>
+  <footer class="shell site-footer"><a class="footer-brand" href="/"><img src="/mark.svg" alt="" width="22" height="22"> Almost</a><a class="footer-guide" href="/#how-it-works">How it works</a></footer>
+  <dialog id="modal" aria-labelledby="dialog-heading"><div id="dialog-content"></div></dialog>
+  <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
